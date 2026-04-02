@@ -1,0 +1,5 @@
+1. database k andar kuch bhi store karne k liye pehle use hum batate h k kis type ka data hum us me store karne wale h ise kehte h schema create karna, schema hum create karte h ek "models" naam k folder k andar "post.model.js" file k andar create karte h.
+
+2. postman k zarye humne jo ek image bheji or us k saath ek caption bheja to terminal me jo output aaya to us me ek "buffer" naam ki cheez h, to yahi buffer hamari image file ka data h jise hame upload karna h imagekit per jo k ek cloud storage provider h.
+
+3. abhi mene ek folder banaya 'services' naam se or us k andar ek file banaya 'storage.service.js' naam se, aisa is liye karte h kyu k aaj to hum imageKit is storage provider ka use kar rahe h per kal hum koi or cloud storage provider ka use kar sakte h. to jis bhi cloud storage provider ka use hum karte h uska code yaha likhte h. 
